@@ -18,11 +18,7 @@ Always prefer a suitable CLI or MCP tool over browser or computer control when i
 
 ## Standing user preference: browser selection
 
-Always use Paseo's embedded browser for pages and visual checks that do not require authentication. Reuse a relevant Paseo browser tab when available; otherwise create one. Unauthenticated browsing does not require permission to use a separate Paseo browser session.
-
-When the user asks a Paseo agent to sign in to a website with the Paseo 1Password service account, use Paseo's built-in browser for that sign-in.
-
-For other authenticated browsing, reuse the user's existing Firefox session and relevant open tab. Never launch a separate Firefox instance, automation profile, or authenticated browser session unless the user explicitly requests it. Before using Firefox DevTools, verify that it is attached to the existing session; if attachment is unverified or unavailable, use computer control of the running Firefox app instead. A tool connection or navigation failure is not permission to launch another instance.
+When a task requires a browser, always use Paseo's built-in browser for authenticated and unauthenticated pages, website sign-ins, and visual checks. Reuse a relevant Paseo browser tab when available. Otherwise, open a new tab in Paseo.
 
 ## Standing user preference: minimum custom code
 
